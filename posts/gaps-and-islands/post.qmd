@@ -1,6 +1,5 @@
 ---
 title: 'The Gaps and Islands Problem'
-date: '2023-10-04'
 description: 'Also known as the overlapping-date-ranges problem, where we study duration data to identify coverage intervals (or, holes)'
 execute: 
   message: false
