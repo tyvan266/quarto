@@ -1,5 +1,5 @@
 ---
-title: 'Exercises in Counting'
+title: 'Counting number at risk'
 description: 'Application to survival analysis' 
 execute: 
   message: false
@@ -128,6 +128,8 @@ ggplot(N_under_observation, aes(x = startFollowUp, y = N_obs)) +
   geom_step(size = 1) + 
   xlab("Time") + 
   ylab("Number under observation") + 
+
+  
   theme_bw() + 
   theme(
     axis.text.x = element_text(size = 16, angle = 45),
